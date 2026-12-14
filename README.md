@@ -20,11 +20,11 @@
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
-<a href="https://linkedin.com/in/gaurav-sonawane-sg" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gaurav-sonawane-sg" height="30" width="40" /></a>
-<a href="https://x.com/GauravShares" target="_blank" rel="noreferrer"><img align="center" src="https://cdn.simpleicons.org/x/white" alt="@GauravShares" height="28" width="36" /></a>
-<a href="https://www.leetcode.com/gauravsonawane18" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="gauravsonawane18" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/gauravsonawane18" target="_blank" rel="noreferrer"><img align="center" src="https://cdn.simpleicons.org/hackerrank/00EA64" alt="gauravsonawane18" height="30" width="38" /></a>
-<a href="https://instagram.com/__gaurav1722__" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__gaurav1722__" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/gaurav-sonawane-sg" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gaurav-sonawane-sg" height="30" width="40" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/GauravShares" target="_blank" rel="noreferrer"><img align="center" src="https://cdn.simpleicons.org/x/white" alt="@GauravShares" height="28" width="36" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.leetcode.com/gauravsonawane18" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="gauravsonawane18" height="30" width="40" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.hackerrank.com/gauravsonawane18" target="_blank" rel="noreferrer"><img align="center" src="https://cdn.simpleicons.org/hackerrank/00EA64" alt="gauravsonawane18" height="30" width="38" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/__gaurav1722__" target="_blank" rel="noreferrer"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="__gaurav1722__" height="30" width="40" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 
 <br><hr>
@@ -84,8 +84,8 @@
 
 <h2>📊 GitHub Stats:</h2>
 
-<p><img align="center" width="500" src="https://github-readme-stats.vercel.app/api/top-langs?username=gauravsonawane18&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=false" alt="Used Language Stats" /></p>
-
-<p>&nbsp;<img align="center" width="500" src="https://github-readme-stats.vercel.app/api?username=gauravsonawane18&show_icons=true&locale=en&theme=dark&hide_border=false" alt="GitHub Stats" /></p>
-
-<p><img align="center" width="500" src="https://github-readme-streak-stats.herokuapp.com/?user=gauravsonawane18&theme=dark&hide_border=false" alt="GitHub Streak Stats" /></p>
+<p align="center">
+  <img height="125" src="https://github-readme-stats.vercel.app/api/top-langs?username=gauravsonawane18&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=false" alt="Most Used Languages" />
+  <img height="125" src="https://github-readme-stats.vercel.app/api?username=gauravsonawane18&show_icons=true&locale=en&theme=dark&hide_border=false" alt="GitHub Stats" />
+  <img height="125" src="https://github-readme-streak-stats.herokuapp.com/?user=gauravsonawane18&theme=dark&hide_border=false" alt="GitHub Streak Stats" />
+</p>
