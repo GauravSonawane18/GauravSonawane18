@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gauravsonawane18&label=Profile%20views&color=0e75b6&style=flat" alt="gauravsonawane18" /> </p>
 
-- 🔭 Working on AI defect-detection prototypes, RAG systems, and FastAPI microservices**
+- 🔭 Working on **AI defect-detection prototypes, RAG systems, and FastAPI microservices**
 
 - 🌱 I’m currently exploring **Agentic AI workflows, Model Context Protocol (MCP), and production LLM optimization**
 
