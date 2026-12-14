@@ -1,19 +1,19 @@
 <img align="center" alt="banner" width="1000" src="https://github.com/GauravSonawane18/GauravSonawane18/blob/main/banner.png">
 
-<h1 align="center">Hi 👋, I'm Gaurav Sonawane</h1>
-<h3 align="center">A passionate developer from India</h3>
+<h1 align="center">Hi 👋, I'm Gaurav S</h1>
+<h3 align="center">Software Engineer · GenAI · RAG · Python · Backend Engineering · System Design</h3>
 
 <img align="right" alt="coding" width="300" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWRucjFvbTMwNDQ0MWZyNnF0bGVhd3pxZWZ3MWE0ZThvYTA2Zm16ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gauravsonawane18&label=Profile%20views&color=0e75b6&style=flat" alt="gauravsonawane18" /> </p>
 
-- 🔭 I’m currently working on **Real-time Chat Application using java**
+- 🔭 Working on AI defect-detection prototypes, RAG systems, and FastAPI microservices**
 
-- 🌱 I’m currently learning **SpringBoot, React**
+- 🌱 I’m currently exploring **Agentic AI workflows, Model Context Protocol (MCP), and production LLM optimization**
 
-- 💬 Ask me about **Java, Python**
+- 💬 Ask me about **Python, FastAPI, RAG, LangChain, PostgreSQL, ChromaDB, Java & DSA**
 
-- 📫 How to reach me **gauravsonawane1722@gmail.com**
+- 📫 Reach me at **garry975310@gmail.com**
 
 - ⚡ Fun fact **I think I am nerd**
 
